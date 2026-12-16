@@ -1,4 +1,4 @@
-// Fastest Log Secret Redactor: Mask PII & Keys
+// Fastest Log Secret Redactor: Mask PII & Keys (byte-exact, lowest CPU wins)
 //
 // Contract (kit RULES.txt): Node 22 runs main.ts, which imports this file.
 // Each run reads the only file /input/<id>.in and writes /output/<id>.out.
